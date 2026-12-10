@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.10.7 (10-12-2026 22:51)
+
+- Boodschappen toevoegen met Siri op je iPhone (Meer → Koppelingen) ([e08d38d](https://github.com/mrhaver/recepkes/commit/e08d38ddecfad4bf9bc8a033eac21255eb1824c9))
+
+[Alle wijzigingen sinds v2026.12.10.6](https://github.com/mrhaver/recepkes/compare/v2026.12.10.6...v2026.12.10.7)
+
 ## v2026.12.10.6 (10-12-2026 15:08)
 
 - Menu: het actieve bolletje schuift soepel naar het nieuwe tabblad ([a3944fb](https://github.com/mrhaver/recepkes/commit/a3944fb9214aea198056e9e0c2d6b5299ea856e6))
