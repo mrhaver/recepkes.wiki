@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.10.6 (10-12-2026 15:08)
+
+- Menu: het actieve bolletje schuift soepel naar het nieuwe tabblad ([a3944fb](https://github.com/mrhaver/recepkes/commit/a3944fb9214aea198056e9e0c2d6b5299ea856e6))
+
+[Alle wijzigingen sinds v2026.12.10.5](https://github.com/mrhaver/recepkes/compare/v2026.12.10.5...v2026.12.10.6)
+
 ## v2026.12.10.5 (10-12-2026 15:05)
 
 - Chefke: chatbalk als glazen pil passend bij het menu, rustiger op tablet en desktop ([abfac51](https://github.com/mrhaver/recepkes/commit/abfac51e44266309d80247f3ed4c508f9a69edee))
