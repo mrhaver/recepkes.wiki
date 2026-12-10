@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.10.4 (10-12-2026 14:55)
+
+- Knop en melding om Recepkes op je beginscherm te zetten; beta-label als pil op mobiel ([e5ddc56](https://github.com/mrhaver/recepkes/commit/e5ddc568d21d1064ffd2314384f55308faf6fdea))
+
+[Alle wijzigingen sinds v2026.12.10.3](https://github.com/mrhaver/recepkes/compare/v2026.12.10.3...v2026.12.10.4)
+
 ## v2026.12.10.3 (10-12-2026 14:51)
 
 - Nieuwe zwevende glazen menubalk, alleen icoontjes en lager op het scherm ([728e678](https://github.com/mrhaver/recepkes/commit/728e67832a822ea9ca19f497319498ae5406f59e))
