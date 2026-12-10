@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.10.8 (10-12-2026 22:55)
+
+- Gedeelde recepten openen in de app: op Android direct, op iPhone via "Kopieer link voor de app" ([0790052](https://github.com/mrhaver/recepkes/commit/0790052fc547079d9316fef7fedf487cfff6bc37))
+
+[Alle wijzigingen sinds v2026.12.10.7](https://github.com/mrhaver/recepkes/compare/v2026.12.10.7...v2026.12.10.8)
+
 ## v2026.12.10.7 (10-12-2026 22:51)
 
 - Boodschappen toevoegen met Siri op je iPhone (Meer → Koppelingen) ([e08d38d](https://github.com/mrhaver/recepkes/commit/e08d38ddecfad4bf9bc8a033eac21255eb1824c9))
