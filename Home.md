@@ -1,1 +1,37 @@
-Welcome to the recepkes wiki!
+# Recepkes
+
+Recepkes is een app voor je telefoon (en computer) om samen met je huishouden recepten te verzamelen,
+het weekmenu te plannen en boodschappen te doen. Met **Chefke**, een AI-kok die meedenkt. Standaard in het Brabants,
+Nederlands kan ook.
+
+- App: **https://app.recepkes.nl**
+- Beta (nieuwe dingen eerst uitproberen): **https://beta-app.recepkes.nl**
+- Wat er nieuw is: **[Release notes](Release-notes)**
+
+## Wat kan het?
+
+| Onderdeel | Wat het doet |
+|---|---|
+| **Chefke** | Vraag wat je vandaag eet, laat hem iets op de lijst of het weekmenu zetten. Stuur een **foto** of plak een **link** (ook Instagram) en hij maakt er een recept van. |
+| **Recepten** | Je eigen kookboek: ingrediënten, stappen, foto, labels. Zoeken op naam, label of ingrediënt. Porties omrekenen met + en −. |
+| **Recepten delen** | Deel een recept via een link; de ontvanger kan het lezen zonder account of met één tik bewaren. |
+| **Boodschappenlijst** | Een recept of hele week in één tik op de lijst, gesorteerd op afdeling, dubbele ingrediënten samengevoegd, live gedeeld met je huisgenoten. |
+| **Weekmenu** | Recepten per dag inplannen. |
+| **Ingrediënten** | Vaste lijst met categorieën (afdeling in de winkel), wordt vanzelf aangevuld. |
+| **Huishouden** | Samen dezelfde recepten, lijst en menu. Iemand uitnodigen met een code of link. |
+| **Siri** (iPhone) | "Hé Siri, zet op Recepkes" en noem je boodschappen. Instellen onder *Meer → Koppelingen*. |
+| **Als app** | Zet Recepkes op je beginscherm (iPhone, Android) of installeer hem op je computer. |
+| **Menu onderaan** | Kies zelf welke onderdelen onderin staan; de rest vind je onder *Meer*. |
+
+## Abonnementen
+
+| | Chefke |
+|---|---|
+| **Afwasser** | Geen chat |
+| **Hulpkok** | Chat met een daglimiet |
+| **Chef-kok** | Onbeperkt |
+
+## Voor ontwikkelaars
+
+Code en technische uitleg staan in de [README](https://github.com/mrhaver/recepkes#readme).
+Elke uitrol naar productie krijgt een tag (`vJJJJ.MM.DD.N`) en een regel in de [Release notes](Release-notes).

@@ -2,6 +2,13 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.10.9 (10-12-2026 23:05)
+
+- Wiki: startpagina met korte uitleg, alle functies en een link naar de release notes ([1662cc1](https://github.com/mrhaver/recepkes/commit/1662cc124abfd5616096e3f45f102b94b64328b5))
+- Uitleg en functies per apparaat: iPhone-, Android- en computerteksten alleen waar ze horen ([39ef78e](https://github.com/mrhaver/recepkes/commit/39ef78e583095c5ebab9f23041519399783ce276))
+
+[Alle wijzigingen sinds v2026.12.10.8](https://github.com/mrhaver/recepkes/compare/v2026.12.10.8...v2026.12.10.9)
+
 ## v2026.12.10.8 (10-12-2026 22:55)
 
 - Gedeelde recepten openen in de app: op Android direct, op iPhone via "Kopieer link voor de app" ([0790052](https://github.com/mrhaver/recepkes/commit/0790052fc547079d9316fef7fedf487cfff6bc37))
