@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.10.3 (10-12-2026 14:51)
+
+- Nieuwe zwevende glazen menubalk, alleen icoontjes en lager op het scherm ([728e678](https://github.com/mrhaver/recepkes/commit/728e67832a822ea9ca19f497319498ae5406f59e))
+
+[Alle wijzigingen sinds v2026.12.10.2](https://github.com/mrhaver/recepkes/compare/v2026.12.10.2...v2026.12.10.3)
+
 ## v2026.12.10.2 (10-12-2026 14:45)
 
 - Beta: zwevende glazen tabbalk (alleen in de beta-build actief) ([daecd4f](https://github.com/mrhaver/recepkes/commit/daecd4fde47e075699410d589a3215f3e0a7f80e))
