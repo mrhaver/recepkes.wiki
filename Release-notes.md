@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.10.5 (10-12-2026 15:05)
+
+- Chefke: chatbalk als glazen pil passend bij het menu, rustiger op tablet en desktop ([abfac51](https://github.com/mrhaver/recepkes/commit/abfac51e44266309d80247f3ed4c508f9a69edee))
+
+[Alle wijzigingen sinds v2026.12.10.4](https://github.com/mrhaver/recepkes/compare/v2026.12.10.4...v2026.12.10.5)
+
 ## v2026.12.10.4 (10-12-2026 14:55)
 
 - Knop en melding om Recepkes op je beginscherm te zetten; beta-label als pil op mobiel ([e5ddc56](https://github.com/mrhaver/recepkes/commit/e5ddc568d21d1064ffd2314384f55308faf6fdea))
