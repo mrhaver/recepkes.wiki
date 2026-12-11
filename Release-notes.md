@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.11.2 (11-12-2026 20:16)
+
+- Nieuwe taal: Zeeuws-Vlaams (Meer → Taal), ook voor Chefke en Siri ([e07b860](https://github.com/mrhaver/recepkes/commit/e07b860156bc69e859f71fdf3da5a1397c6380ee))
+
+[Alle wijzigingen sinds v2026.12.11.1](https://github.com/mrhaver/recepkes/compare/v2026.12.11.1...v2026.12.11.2)
+
 ## v2026.12.11.1 (11-12-2026 20:10)
 
 - Wachtwoord vergeten: herstellink per mail en daarna een nieuw wachtwoord kiezen ([0a4847d](https://github.com/mrhaver/recepkes/commit/0a4847da8f41537c272dd87b28d393f3aefc8000))

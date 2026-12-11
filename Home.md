@@ -1,8 +1,8 @@
 # Recepkes
 
 Recepkes is een app voor je telefoon (en computer) om samen met je huishouden recepten te verzamelen,
-het weekmenu te plannen en boodschappen te doen. Met **Chefke**, een AI-kok die meedenkt. Standaard in het Brabants,
-Nederlands kan ook.
+het weekmenu te plannen en boodschappen te doen. Met **Chefke**, een AI-kok die meedenkt. Standaard in het Brabants;
+Zeeuws-Vlaams en gewoon Nederlands kunnen ook (Meer → Taal).
 
 - App: **https://app.recepkes.nl**
 - Beta (nieuwe dingen eerst uitproberen): **https://beta-app.recepkes.nl**
