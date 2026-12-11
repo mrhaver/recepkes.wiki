@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.11.1 (11-12-2026 20:10)
+
+- Wachtwoord vergeten: herstellink per mail en daarna een nieuw wachtwoord kiezen ([0a4847d](https://github.com/mrhaver/recepkes/commit/0a4847da8f41537c272dd87b28d393f3aefc8000))
+
+[Alle wijzigingen sinds v2026.12.10.9](https://github.com/mrhaver/recepkes/compare/v2026.12.10.9...v2026.12.11.1)
+
 ## v2026.12.10.9 (10-12-2026 23:05)
 
 - Wiki: startpagina met korte uitleg, alle functies en een link naar de release notes ([1662cc1](https://github.com/mrhaver/recepkes/commit/1662cc124abfd5616096e3f45f102b94b64328b5))
