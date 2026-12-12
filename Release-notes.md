@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.16 (12-12-2026 19:58)
+
+- Blijft de app langer dan 10 seconden laden, dan vraagt hij je om opnieuw te starten ([33cbdb8](https://github.com/mrhaver/recepkes/commit/33cbdb84c826044a40da94b8a92337f85f4e5462))
+
+[Alle wijzigingen sinds v2026.12.12.15](https://github.com/mrhaver/recepkes/compare/v2026.12.12.15...v2026.12.12.16)
+
 ## v2026.12.12.15 (12-12-2026 14:32)
 
 - Meer: links binnen een kaart gewoon zwart, en een vol menu onderin is duidelijk te zien ([5ffae66](https://github.com/mrhaver/recepkes/commit/5ffae667f8f1899228dc5fd4db92dd03ff8abea5))
