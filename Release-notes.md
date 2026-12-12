@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.7 (12-12-2026 09:23)
+
+- Plaatjes bij recepten zijn voorlopig alleen links naar foto's (van de receptsite of Pexels); AI-plaatjes zijn weer weg ([f5638fe](https://github.com/mrhaver/recepkes/commit/f5638fecf3176f4a0f5399bb3fe6c5c8fad397d3))
+
+[Alle wijzigingen sinds v2026.12.12.6](https://github.com/mrhaver/recepkes/compare/v2026.12.12.6...v2026.12.12.7)
+
 ## v2026.12.12.6 (12-12-2026 01:48)
 
 - Recept van een link: vaker een foto erbij (van de site of Instagram, anders Pexels, bij Chef-kok desnoods een AI-plaatje) ([fb7f4cd](https://github.com/mrhaver/recepkes/commit/fb7f4cddecf77a876f45b793c4af568f7b5d1bcd))

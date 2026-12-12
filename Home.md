@@ -12,7 +12,7 @@ Zeeuws-Vlaams en gewoon Nederlands kunnen ook (Meer → Taal).
 
 | Onderdeel | Wat het doet |
 |---|---|
-| **Chefke** | Vraag wat je vandaag eet, laat hem iets op de lijst of het weekmenu zetten. Stuur een **foto** of plak een **link** (ook Instagram) en hij maakt er een recept van, met de foto van de site of het Instagram-bericht erbij (geen foto? dan zoekt hij er een bij Pexels, en bij Chef-kok maakt de AI er desnoods een). Vraag om een **plaatje** bij je recepten: hij zoekt 3 foto's (Pexels) of laat de AI er een maken. |
+| **Chefke** | Vraag wat je vandaag eet, laat hem iets op de lijst of het weekmenu zetten. Stuur een **foto** of plak een **link** (ook Instagram) en hij maakt er een recept van, met de foto van de site erbij (geen foto? dan zoekt hij er een bij Pexels). Vraag om een **foto** bij je recepten: hij zoekt er 3 bij Pexels en jij kiest. |
 | **Recepten** | Je eigen kookboek: ingrediënten, stappen, foto, labels. Zoeken op naam, label of ingrediënt. Porties omrekenen met + en −. |
 | **Recepten delen** | Deel een recept via een link; de ontvanger kan het lezen zonder account of met één tik bewaren. |
 | **Boodschappenlijst** | Een recept of hele week in één tik op de lijst, gesorteerd op afdeling, dubbele ingrediënten samengevoegd, live gedeeld met je huisgenoten. |
@@ -25,11 +25,11 @@ Zeeuws-Vlaams en gewoon Nederlands kunnen ook (Meer → Taal).
 
 ## Abonnementen
 
-| | Prijs | AI-imports (foto/link) | Chefke | Recepten | Plaatjes bij recepten | Siri |
+| | Prijs | AI-imports (foto/link) | Chefke | Recepten | Foto's zoeken bij recepten | Siri |
 |---|---|---|---|---|---|---|
 | **Afwasser** | Gratis | 3 + 3 per week | 5 berichten per week | tot 25 | – | – |
-| **Hulpkok** | €1 per maand | 20 + 50 per dag | 25 berichten per dag | onbeperkt | foto's zoeken, 1 AI-plaatje per dag | ✓ |
-| **Chef-kok** | €2 per maand | onbeperkt | onbeperkt | onbeperkt | foto's zoeken, 10 AI-plaatjes per dag | ✓ |
+| **Hulpkok** | €1 per maand | 20 + 50 per dag | 25 berichten per dag | onbeperkt | ✓ | ✓ |
+| **Chef-kok** | €2 per maand | onbeperkt | onbeperkt | onbeperkt | ✓ | ✓ |
 
 Recepten, weekmenu en boodschappenlijst werken in elk abonnement.
 
