@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.8 (12-12-2026 10:16)
+
+- Boodschappen uit een lang lijstje of een foto (vanaf Hulpkok) en abonnement afsluiten via Stripe (klaargezet, nog uit) ([35315a4](https://github.com/mrhaver/recepkes/commit/35315a4ead93fb39d6324258f69df49f7ca7c689))
+
+[Alle wijzigingen sinds v2026.12.12.7](https://github.com/mrhaver/recepkes/compare/v2026.12.12.7...v2026.12.12.8)
+
 ## v2026.12.12.7 (12-12-2026 09:23)
 
 - Plaatjes bij recepten zijn voorlopig alleen links naar foto's (van de receptsite of Pexels); AI-plaatjes zijn weer weg ([f5638fe](https://github.com/mrhaver/recepkes/commit/f5638fecf3176f4a0f5399bb3fe6c5c8fad397d3))
