@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.12 (12-12-2026 12:50)
+
+- Instellingen: kaarten in- en uitklappen (de app onthoudt hoe je ze achterliet) ([076d4b6](https://github.com/mrhaver/recepkes/commit/076d4b6961aeac328056933d6891aa6336ffb160))
+
+[Alle wijzigingen sinds v2026.12.12.11](https://github.com/mrhaver/recepkes/compare/v2026.12.12.11...v2026.12.12.12)
+
 ## v2026.12.12.11 (12-12-2026 11:47)
 
 - Pushmeldingen: uitrol controleert of de database klaar is ([3787b0c](https://github.com/mrhaver/recepkes/commit/3787b0c32f9bd949341f03ee9d8fe833705d995d))
