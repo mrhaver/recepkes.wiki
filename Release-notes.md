@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.14 (12-12-2026 13:19)
+
+- Meer: menu en extra pagina's samen, Koppelingen als eigen groep, en na een update scrollt de app weer goed ([671a99d](https://github.com/mrhaver/recepkes/commit/671a99d5c1e9a826eb9c68c031beef804a55c1d5))
+
+[Alle wijzigingen sinds v2026.12.12.13](https://github.com/mrhaver/recepkes/compare/v2026.12.12.13...v2026.12.12.14)
+
 ## v2026.12.12.13 (12-12-2026 13:12)
 
 - Meer: alle links bij elkaar (ook Abonnement, Siri en Beheer) en overal dezelfde groene kop met icoon ([f2fef38](https://github.com/mrhaver/recepkes/commit/f2fef38b22b67cf0891af966012bf3a1fd41e7b4))
