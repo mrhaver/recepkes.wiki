@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.9 (12-12-2026 11:27)
+
+- Boodschappen: de app koppelt wat je typt aan je ingrediënten, raadt de afdeling en vraagt "Bedoel je…?" bij een typfout ([cd5d1dd](https://github.com/mrhaver/recepkes/commit/cd5d1ddeeeb0935995c459720da15314884ba696))
+
+[Alle wijzigingen sinds v2026.12.12.8](https://github.com/mrhaver/recepkes/compare/v2026.12.12.8...v2026.12.12.9)
+
 ## v2026.12.12.8 (12-12-2026 10:16)
 
 - Boodschappen uit een lang lijstje of een foto (vanaf Hulpkok) en abonnement afsluiten via Stripe (klaargezet, nog uit) ([35315a4](https://github.com/mrhaver/recepkes/commit/35315a4ead93fb39d6324258f69df49f7ca7c689))

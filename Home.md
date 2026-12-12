@@ -15,7 +15,7 @@ Zeeuws-Vlaams en gewoon Nederlands kunnen ook (Meer → Taal).
 | **Chefke** | Vraag wat je vandaag eet, laat hem iets op de lijst of het weekmenu zetten. Stuur een **foto** of plak een **link** (ook Instagram) en hij maakt er een recept van, met de foto van de site erbij (geen foto? dan zoekt hij er een bij Pexels). Vraag om een **foto** bij je recepten: hij zoekt er 3 bij Pexels en jij kiest. |
 | **Recepten** | Je eigen kookboek: ingrediënten, stappen, foto, labels. Zoeken op naam, label of ingrediënt. Porties omrekenen met + en −. |
 | **Recepten delen** | Deel een recept via een link; de ontvanger kan het lezen zonder account of met één tik bewaren. |
-| **Boodschappenlijst** | Plak een lang lijstje, appje of recept, of maak een foto van een briefje: de AI zet de boodschappen klaar (vanaf Hulpkok). Een recept of hele week in één tik op de lijst, gesorteerd op afdeling, dubbele ingrediënten samengevoegd, live gedeeld met je huisgenoten. |
+| **Boodschappenlijst** | Plak een lang lijstje, appje of recept, of maak een foto van een briefje: de AI zet de boodschappen klaar (vanaf Hulpkok). Typ je zelf iets, dan koppelt de app het aan je ingrediënten en raadt hij de afdeling; bij een typfout vraagt hij "Bedoel je…?". Een recept of hele week in één tik op de lijst, gesorteerd op afdeling, dubbele ingrediënten samengevoegd, live gedeeld met je huisgenoten. |
 | **Weekmenu** | Recepten per dag inplannen. |
 | **Ingrediënten** | Vaste lijst met categorieën (afdeling in de winkel), wordt vanzelf aangevuld. |
 | **Huishouden** | Samen dezelfde recepten, lijst en menu. Iemand uitnodigen met een code of link. |
