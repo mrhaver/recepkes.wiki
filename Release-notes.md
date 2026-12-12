@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.11 (12-12-2026 11:47)
+
+- Pushmeldingen: uitrol controleert of de database klaar is ([3787b0c](https://github.com/mrhaver/recepkes/commit/3787b0c32f9bd949341f03ee9d8fe833705d995d))
+
+[Alle wijzigingen sinds v2026.12.12.10](https://github.com/mrhaver/recepkes/compare/v2026.12.12.10...v2026.12.12.11)
+
 ## v2026.12.12.10 (12-12-2026 11:43)
 
 - Pushmeldingen: seintje bij nieuwe recepten, boodschappen en weekmenu, wat je vandaag eet, en als je een tijdje weg bent ([fa9058a](https://github.com/mrhaver/recepkes/commit/fa9058ae81e6c899aedbd66b51c7fe0f62a9988a))
