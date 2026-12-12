@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.10 (12-12-2026 11:43)
+
+- Pushmeldingen: seintje bij nieuwe recepten, boodschappen en weekmenu, wat je vandaag eet, en als je een tijdje weg bent ([fa9058a](https://github.com/mrhaver/recepkes/commit/fa9058ae81e6c899aedbd66b51c7fe0f62a9988a))
+
+[Alle wijzigingen sinds v2026.12.12.9](https://github.com/mrhaver/recepkes/compare/v2026.12.12.9...v2026.12.12.10)
+
 ## v2026.12.12.9 (12-12-2026 11:27)
 
 - Boodschappen: de app koppelt wat je typt aan je ingrediënten, raadt de afdeling en vraagt "Bedoel je…?" bij een typfout ([cd5d1dd](https://github.com/mrhaver/recepkes/commit/cd5d1ddeeeb0935995c459720da15314884ba696))

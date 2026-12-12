@@ -19,6 +19,7 @@ Zeeuws-Vlaams en gewoon Nederlands kunnen ook (Meer → Taal).
 | **Weekmenu** | Recepten per dag inplannen. |
 | **Ingrediënten** | Vaste lijst met categorieën (afdeling in de winkel), wordt vanzelf aangevuld. |
 | **Huishouden** | Samen dezelfde recepten, lijst en menu. Iemand uitnodigen met een code of link. |
+| **Meldingen** | Pushmeldingen als een huisgenoot een recept toevoegt, iets op de lijst of het weekmenu zet of boodschappen afvinkt, als er iemand bij het huishouden komt, wat er vandaag op het menu staat, en een seintje als je een paar dagen niet geweest bent. Elke soort apart aan of uit onder *Meer → Meldingen*, in je eigen taal. Uitloggen = geen meldingen meer. Op de iPhone: eerst op het beginscherm zetten. |
 | **Siri** (iPhone) | "Hé Siri, zet op Recepkes" en noem je boodschappen. Instellen onder *Meer → Koppelingen*. |
 | **Als app** | Zet Recepkes op je beginscherm (iPhone, Android) of installeer hem op je computer. |
 | **Menu onderaan** | Kies zelf welke onderdelen onderin staan; de rest vind je onder *Meer*. |
