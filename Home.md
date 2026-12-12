@@ -25,11 +25,13 @@ Zeeuws-Vlaams en gewoon Nederlands kunnen ook (Meer → Taal).
 
 ## Abonnementen
 
-| | Chefke |
-|---|---|
-| **Afwasser** | Geen chat |
-| **Hulpkok** | Chat met een daglimiet |
-| **Chef-kok** | Onbeperkt |
+| | Prijs | AI-imports (foto/link) | Chefke | Recepten | Siri |
+|---|---|---|---|---|---|
+| **Afwasser** | Gratis | 3 + 3 per week | 5 berichten per week | tot 25 | – |
+| **Hulpkok** | €1 per maand | 20 + 50 per dag | 25 berichten per dag | onbeperkt | ✓ |
+| **Chef-kok** | €2 per maand | onbeperkt | onbeperkt | onbeperkt | ✓ |
+
+Recepten, weekmenu en boodschappenlijst werken in elk abonnement.
 
 ## Voor ontwikkelaars
 

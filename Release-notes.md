@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.4 (12-12-2026 01:28)
+
+- Abonnementen: Afwasser wordt een gratis proefversie (AI per week, tot 25 recepten), Hulpkok €1 en Chef-kok €2 per maand ([a37b4c1](https://github.com/mrhaver/recepkes/commit/a37b4c12f2a2af3bf72d966d7e8f5e9b75f03052))
+
+[Alle wijzigingen sinds v2026.12.12.3](https://github.com/mrhaver/recepkes/compare/v2026.12.12.3...v2026.12.12.4)
+
 ## v2026.12.12.3 (12-12-2026 01:14)
 
 - Chefke: lange links lopen niet meer uit het tekstblokje ([9cf77f9](https://github.com/mrhaver/recepkes/commit/9cf77f94116b5b612a963139965588e39d1a5480))
