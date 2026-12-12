@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.2 (12-12-2026 01:08)
+
+- Mails voor een nieuw account en wachtwoord vergeten in je eigen taal (Brabants, Zeeuws-Vlaams of Nederlands) ([a92a498](https://github.com/mrhaver/recepkes/commit/a92a4982da4f7b499a8a07f4e290aa9404d5fbd7))
+
+[Alle wijzigingen sinds v2026.12.12.1](https://github.com/mrhaver/recepkes/compare/v2026.12.12.1...v2026.12.12.2)
+
 ## v2026.12.12.1 (12-12-2026 01:01)
 
 - Mails komen nu van noreply@recepkes.nl, met een nette opmaak in de stijl van de app ([39d34e7](https://github.com/mrhaver/recepkes/commit/39d34e7c276dba41244cc0990097c1da539d4fd0))
