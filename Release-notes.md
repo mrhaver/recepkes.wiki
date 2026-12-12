@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.15 (12-12-2026 14:32)
+
+- Meer: links binnen een kaart gewoon zwart, en een vol menu onderin is duidelijk te zien ([5ffae66](https://github.com/mrhaver/recepkes/commit/5ffae667f8f1899228dc5fd4db92dd03ff8abea5))
+
+[Alle wijzigingen sinds v2026.12.12.14](https://github.com/mrhaver/recepkes/compare/v2026.12.12.14...v2026.12.12.15)
+
 ## v2026.12.12.14 (12-12-2026 13:19)
 
 - Meer: menu en extra pagina's samen, Koppelingen als eigen groep, en na een update scrollt de app weer goed ([671a99d](https://github.com/mrhaver/recepkes/commit/671a99d5c1e9a826eb9c68c031beef804a55c1d5))
