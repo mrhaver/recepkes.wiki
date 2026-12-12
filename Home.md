@@ -12,7 +12,7 @@ Zeeuws-Vlaams en gewoon Nederlands kunnen ook (Meer → Taal).
 
 | Onderdeel | Wat het doet |
 |---|---|
-| **Chefke** | Vraag wat je vandaag eet, laat hem iets op de lijst of het weekmenu zetten. Stuur een **foto** of plak een **link** (ook Instagram) en hij maakt er een recept van. Vraag om een **plaatje** bij je recepten: hij zoekt 3 foto's (Pexels) of laat de AI er een maken. |
+| **Chefke** | Vraag wat je vandaag eet, laat hem iets op de lijst of het weekmenu zetten. Stuur een **foto** of plak een **link** (ook Instagram) en hij maakt er een recept van, met de foto van de site of het Instagram-bericht erbij (geen foto? dan zoekt hij er een bij Pexels, en bij Chef-kok maakt de AI er desnoods een). Vraag om een **plaatje** bij je recepten: hij zoekt 3 foto's (Pexels) of laat de AI er een maken. |
 | **Recepten** | Je eigen kookboek: ingrediënten, stappen, foto, labels. Zoeken op naam, label of ingrediënt. Porties omrekenen met + en −. |
 | **Recepten delen** | Deel een recept via een link; de ontvanger kan het lezen zonder account of met één tik bewaren. |
 | **Boodschappenlijst** | Een recept of hele week in één tik op de lijst, gesorteerd op afdeling, dubbele ingrediënten samengevoegd, live gedeeld met je huisgenoten. |
