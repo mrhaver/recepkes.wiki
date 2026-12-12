@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.3 (12-12-2026 01:14)
+
+- Chefke: lange links lopen niet meer uit het tekstblokje ([9cf77f9](https://github.com/mrhaver/recepkes/commit/9cf77f94116b5b612a963139965588e39d1a5480))
+
+[Alle wijzigingen sinds v2026.12.12.2](https://github.com/mrhaver/recepkes/compare/v2026.12.12.2...v2026.12.12.3)
+
 ## v2026.12.12.2 (12-12-2026 01:08)
 
 - Mails voor een nieuw account en wachtwoord vergeten in je eigen taal (Brabants, Zeeuws-Vlaams of Nederlands) ([a92a498](https://github.com/mrhaver/recepkes/commit/a92a4982da4f7b499a8a07f4e290aa9404d5fbd7))
