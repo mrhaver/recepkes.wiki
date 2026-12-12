@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.12.1 (12-12-2026 01:01)
+
+- Mails komen nu van noreply@recepkes.nl, met een nette opmaak in de stijl van de app ([39d34e7](https://github.com/mrhaver/recepkes/commit/39d34e7c276dba41244cc0990097c1da539d4fd0))
+
+[Alle wijzigingen sinds v2026.12.11.2](https://github.com/mrhaver/recepkes/compare/v2026.12.11.2...v2026.12.12.1)
+
 ## v2026.12.11.2 (11-12-2026 20:16)
 
 - Nieuwe taal: Zeeuws-Vlaams (Meer → Taal), ook voor Chefke en Siri ([e07b860](https://github.com/mrhaver/recepkes/commit/e07b860156bc69e859f71fdf3da5a1397c6380ee))
