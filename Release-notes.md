@@ -2,6 +2,13 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.13.4 (13-12-2026 16:58)
+
+- Uitrol: beta-only migraties blokkeren de uitrol vanaf main niet meer ([89a1a44](https://github.com/mrhaver/recepkes/commit/89a1a44b4c5ddaa85d8f68c73aa6d18aa39e8bec))
+- Recept: scherm blijft aan tijdens het koken ([0996cfb](https://github.com/mrhaver/recepkes/commit/0996cfb516dcc45906306b40cabe4e8bc6b0fc60))
+
+[Alle wijzigingen sinds v2026.12.13.3](https://github.com/mrhaver/recepkes/compare/v2026.12.13.3...v2026.12.13.4)
+
 ## v2026.12.13.3 (13-12-2026 08:01)
 
 - Abonnement: duidelijk dat zelf wisselen nog niet kan en binnenkort komt ([fc0f60e](https://github.com/mrhaver/recepkes/commit/fc0f60e2645f3d3093e7c2bf73635a6a058d03d1))
