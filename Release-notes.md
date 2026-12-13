@@ -2,6 +2,13 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.13.10 (13-12-2026 23:02)
+
+- Rondleiding: door de stappen vegen; goede doel bovenaan bij Abonnement ([0a53b8f](https://github.com/mrhaver/recepkes/commit/0a53b8f8a1eb646e5e5bdb32ba7e65e03b1d0ea4))
+- Laadscherm staat ook in beta netjes in het midden ([5170eb0](https://github.com/mrhaver/recepkes/commit/5170eb07fb93ec6684d5924a60ef806a29abd09f))
+
+[Alle wijzigingen sinds v2026.12.13.9](https://github.com/mrhaver/recepkes/compare/v2026.12.13.9...v2026.12.13.10)
+
 ## v2026.12.13.9 (13-12-2026 22:57)
 
 - Recepten delen vanuit Instagram en andere apps naar Recepkes ([e8cafa0](https://github.com/mrhaver/recepkes/commit/e8cafa0d5510aa33f82d8259aa19cc76e5b194cb))
