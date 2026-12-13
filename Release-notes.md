@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.13.7 (13-12-2026 20:09)
+
+- Nieuw recept: foto en link staan uit als je AI-limiet op is ([7ff74d5](https://github.com/mrhaver/recepkes/commit/7ff74d5deb415c8150ad9c595303f49dd6560c8e))
+
+[Alle wijzigingen sinds v2026.12.13.6](https://github.com/mrhaver/recepkes/compare/v2026.12.13.6...v2026.12.13.7)
+
 ## v2026.12.13.6 (13-12-2026 17:45)
 
 - Wiki: kaarten die bijna verlopen zie je in de app ([82fbf79](https://github.com/mrhaver/recepkes/commit/82fbf7964684adbd105637ec33e3c15c2ea3b009))
