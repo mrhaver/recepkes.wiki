@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.13.12 (13-12-2026 23:24)
+
+- Bij de daglimiet stopt het inlezen: geen tekstherkenning meer, zelf invoeren kan wel ([6626c4c](https://github.com/mrhaver/recepkes/commit/6626c4cf0a603b1a2b94381e4da316d71530711e))
+
+[Alle wijzigingen sinds v2026.12.13.11](https://github.com/mrhaver/recepkes/compare/v2026.12.13.11...v2026.12.13.12)
+
 ## v2026.12.13.11 (13-12-2026 23:19)
 
 - Chefke leest je recepten in (in plaats van "de AI") ([c994e6b](https://github.com/mrhaver/recepkes/commit/c994e6bc4027f9f62bbd99605a96c8aa2fb8e2e0))
