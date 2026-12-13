@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.13.3 (13-12-2026 08:01)
+
+- Abonnement: duidelijk dat zelf wisselen nog niet kan en binnenkort komt ([fc0f60e](https://github.com/mrhaver/recepkes/commit/fc0f60e2645f3d3093e7c2bf73635a6a058d03d1))
+
+[Alle wijzigingen sinds v2026.12.13.2](https://github.com/mrhaver/recepkes/compare/v2026.12.13.2...v2026.12.13.3)
+
 ## v2026.12.13.2 (13-12-2026 07:51)
 
 - Huishouden: overstappen, toegang goedkeuren en berichten bij openen ([669ea1e](https://github.com/mrhaver/recepkes/commit/669ea1e90a0a86694ea31e83c18928268cbf5a47))
