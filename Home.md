@@ -27,14 +27,20 @@ Zeeuws-Vlaams en gewoon Nederlands kunnen ook (Meer → Taal).
 
 ## Abonnementen
 
-| | Prijs | AI-imports (foto/link) | Chefke | Recepten | Boodschappen uit tekst/foto | Foto's zoeken bij recepten | Siri |
-|---|---|---|---|---|---|---|---|
-| **Afwasser** | Gratis | 3 + 3 per week | 5 berichten per week | tot 25 | – | – | – |
-| **Hulpkok** | €1 per maand | 20 + 50 per dag | 25 berichten per dag | onbeperkt | 20 per dag | ✓ | ✓ |
-| **Chef-kok** | €2 per maand | onbeperkt | onbeperkt | onbeperkt | onbeperkt | ✓ | ✓ |
+| | Prijs | Recepten | AI-imports (foto of link) | Chefke | Boodschappen uit tekst/foto | Meldingen | Kaarten | Koppelingen (Siri) |
+|---|---|---|---|---|---|---|---|---|
+| **Afwasser** | Gratis | tot 10 | 1 per dag | 3 berichten per dag | 1 per dag | – | – | – |
+| **Hulpkok** | €1,50 per maand | tot 100 | 3 per dag | 25 berichten per dag | 20 per dag | ✓ | tot 10 | ✓ |
+| **Chef-kok** | €3 per maand | onbeperkt | 10 per dag | onbeperkt | onbeperkt | ✓ | onbeperkt | ✓ |
 
-Recepten, weekmenu en boodschappenlijst werken in elk abonnement. Een abonnement afsluiten, wisselen of opzeggen doe je onder
-*Meer → Abonnement* (betalen via Stripe, per maand).
+**30% van elk abonnement gaat naar de Voedselbank en Stichting Armoedefonds.**
+
+Recepten, weekmenu en boodschappenlijst werken in elk abonnement. Ga je naar een kleiner abonnement, dan blijven je oudste
+recepten (tot het maximum) open en gaan de andere op slot: er gaat niets verloren. Een abonnement afsluiten, wisselen of
+opzeggen doe je onder *Meer → Abonnement* (betalen via Stripe, per maand).
+
+Nieuw? De eerste keer na het inloggen biedt de app een korte **rondleiding** aan (later opnieuw via *Meer*). Bij het
+aanmaken van een account kies je meteen je **taal**: Brabants, Zeeuws-Vlaams of Nederlands.
 
 ## Voor ontwikkelaars
 

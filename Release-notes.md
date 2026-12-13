@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.13.8 (13-12-2026 22:48)
+
+- Nieuwe abonnementen (Hulpkok €1,50, Chef-kok €3, 30% naar goede doelen), rondleiding en taal kiezen bij aanmelden ([e7b1fa7](https://github.com/mrhaver/recepkes/commit/e7b1fa7adeea5f34562b7735f62fc26463914bc6))
+
+[Alle wijzigingen sinds v2026.12.13.7](https://github.com/mrhaver/recepkes/compare/v2026.12.13.7...v2026.12.13.8)
+
 ## v2026.12.13.7 (13-12-2026 20:09)
 
 - Nieuw recept: foto en link staan uit als je AI-limiet op is ([7ff74d5](https://github.com/mrhaver/recepkes/commit/7ff74d5deb415c8150ad9c595303f49dd6560c8e))
