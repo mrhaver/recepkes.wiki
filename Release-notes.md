@@ -2,6 +2,14 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.13.6 (13-12-2026 17:45)
+
+- Wiki: kaarten die bijna verlopen zie je in de app ([82fbf79](https://github.com/mrhaver/recepkes/commit/82fbf7964684adbd105637ec33e3c15c2ea3b009))
+- Kaarten: klantenkaarten en cadeaukaarten bij de hand, met scannen en saldo ([a6b78ad](https://github.com/mrhaver/recepkes/commit/a6b78ad013888e5567f3e8160fbefbcd64f02703))
+- Boodschappen: per recept zien hoeveel er al in het mandje ligt ([a7c28d5](https://github.com/mrhaver/recepkes/commit/a7c28d5a23e555c0dc133f5e0348e70400674de8))
+
+[Alle wijzigingen sinds v2026.12.13.5](https://github.com/mrhaver/recepkes/compare/v2026.12.13.5...v2026.12.13.6)
+
 ## v2026.12.13.5 (13-12-2026 17:39)
 
 - Menubalk blijft na een update op zijn plek en scrolt niet meer mee ([7f73831](https://github.com/mrhaver/recepkes/commit/7f738313c29ba6902876eaf08db823a9ea8b814e))
