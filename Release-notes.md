@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.13.9 (13-12-2026 22:57)
+
+- Recepten delen vanuit Instagram en andere apps naar Recepkes ([e8cafa0](https://github.com/mrhaver/recepkes/commit/e8cafa0d5510aa33f82d8259aa19cc76e5b194cb))
+
+[Alle wijzigingen sinds v2026.12.13.8](https://github.com/mrhaver/recepkes/compare/v2026.12.13.8...v2026.12.13.9)
+
 ## v2026.12.13.8 (13-12-2026 22:48)
 
 - Nieuwe abonnementen (Hulpkok €1,50, Chef-kok €3, 30% naar goede doelen), rondleiding en taal kiezen bij aanmelden ([e7b1fa7](https://github.com/mrhaver/recepkes/commit/e7b1fa7adeea5f34562b7735f62fc26463914bc6))
