@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.13.5 (13-12-2026 17:39)
+
+- Menubalk blijft na een update op zijn plek en scrolt niet meer mee ([7f73831](https://github.com/mrhaver/recepkes/commit/7f738313c29ba6902876eaf08db823a9ea8b814e))
+
+[Alle wijzigingen sinds v2026.12.13.4](https://github.com/mrhaver/recepkes/compare/v2026.12.13.4...v2026.12.13.5)
+
 ## v2026.12.13.4 (13-12-2026 16:58)
 
 - Uitrol: beta-only migraties blokkeren de uitrol vanaf main niet meer ([89a1a44](https://github.com/mrhaver/recepkes/commit/89a1a44b4c5ddaa85d8f68c73aa6d18aa39e8bec))
