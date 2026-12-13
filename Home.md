@@ -18,7 +18,7 @@ Zeeuws-Vlaams en gewoon Nederlands kunnen ook (Meer → Taal).
 | **Boodschappenlijst** | Plak een lang lijstje, appje of recept, of maak een foto van een briefje: de AI zet de boodschappen klaar (vanaf Hulpkok). Typ je zelf iets, dan koppelt de app het aan je ingrediënten en raadt hij de afdeling; bij een typfout vraagt hij "Bedoel je…?". Een recept of hele week in één tik op de lijst, gesorteerd op afdeling, dubbele ingrediënten samengevoegd, live gedeeld met je huisgenoten. |
 | **Weekmenu** | Recepten per dag inplannen. |
 | **Ingrediënten** | Vaste lijst met categorieën (afdeling in de winkel), wordt vanzelf aangevuld. |
-| **Huishouden** | Samen dezelfde recepten, lijst en menu. Iemand uitnodigen met een code of link. |
+| **Huishouden** | Samen dezelfde recepten, lijst en menu. Iemand uitnodigen met een code of link. Wie het huishouden aanmaakt is beheerder; een beheerder kan anderen beheerder maken of iemand uit het huishouden halen. De laatste beheerder kan niet weg. |
 | **Meldingen** | Pushmeldingen als een huisgenoot een recept toevoegt, iets op de lijst of het weekmenu zet of boodschappen afvinkt, als er iemand bij het huishouden komt, wat er vandaag op het menu staat, en een seintje als je een paar dagen niet geweest bent. Elke soort apart aan of uit onder *Meer → Meldingen*, in je eigen taal. Uitloggen = geen meldingen meer. Op de iPhone: eerst op het beginscherm zetten. |
 | **Siri** (iPhone) | "Hé Siri, zet op Recepkes" en noem je boodschappen. Instellen onder *Meer → Koppelingen*. |
 | **Als app** | Zet Recepkes op je beginscherm (iPhone, Android) of installeer hem op je computer. |

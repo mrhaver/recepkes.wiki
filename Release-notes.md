@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.13.1 (13-12-2026 07:35)
+
+- Huishouden: beheerders kunnen iemand beheerder maken of uit het huishouden halen ([d1d5230](https://github.com/mrhaver/recepkes/commit/d1d52302e7998b5995775c4e72e8680455e5a43c))
+
+[Alle wijzigingen sinds v2026.12.12.16](https://github.com/mrhaver/recepkes/compare/v2026.12.12.16...v2026.12.13.1)
+
 ## v2026.12.12.16 (12-12-2026 19:58)
 
 - Blijft de app langer dan 10 seconden laden, dan vraagt hij je om opnieuw te starten ([33cbdb8](https://github.com/mrhaver/recepkes/commit/33cbdb84c826044a40da94b8a92337f85f4e5462))
