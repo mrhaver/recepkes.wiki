@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.14.7 (14-12-2026 16:45)
+
+- Recepten sorteren en filteren op labels, cijfer en bereidingstijd ([525684f](https://github.com/mrhaver/recepkes/commit/525684fbba572f5f462f040e0ab51405783c41d6))
+
+[Alle wijzigingen sinds v2026.12.14.6](https://github.com/mrhaver/recepkes/compare/v2026.12.14.6...v2026.12.14.7)
+
 ## v2026.12.14.6 (14-12-2026 15:09)
 
 - Weekmenu met ontbijt, lunch, diner en meer; de melding vertelt wat jullie vanavond eten ([d7bf4f5](https://github.com/mrhaver/recepkes/commit/d7bf4f526cc327870c40f4cc92f5ec1f2566894d))
