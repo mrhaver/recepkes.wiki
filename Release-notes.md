@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.14.2 (14-12-2026 10:29)
+
+- Instagram: lukt het inlezen niet, dan zegt Chefke dat het recept in de caption moet staan ([5e39838](https://github.com/mrhaver/recepkes/commit/5e398387708421c160a22f0dbe50415912ad818d))
+
+[Alle wijzigingen sinds v2026.12.14.1](https://github.com/mrhaver/recepkes/compare/v2026.12.14.1...v2026.12.14.2)
+
 ## v2026.12.14.1 (14-12-2026 10:18)
 
 - Kaarten: code meteen groot op wit scherm, met tip voor de helderheid ([18f9724](https://github.com/mrhaver/recepkes/commit/18f9724ae58b8e83337bf9540f1409aff2a9b984))
