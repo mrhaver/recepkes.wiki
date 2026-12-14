@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.14.16 (14-12-2026 22:57)
+
+- Brabants: 'Hedde gij een idee' bij Chefke ([1b84b09](https://github.com/mrhaver/recepkes/commit/1b84b09130b6478bbb1be4171f4ab404af1be992))
+
+[Alle wijzigingen sinds v2026.12.14.15](https://github.com/mrhaver/recepkes/compare/v2026.12.14.15...v2026.12.14.16)
+
 ## v2026.12.14.15 (14-12-2026 22:54)
 
 - Afwasser: 20 berichten per dag met Chefke kletsen ([b170b3a](https://github.com/mrhaver/recepkes/commit/b170b3a588a8dc3b2d370a0cf3027eea92b9f1f6))
