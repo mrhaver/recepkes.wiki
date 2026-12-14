@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.14.3 (14-12-2026 10:41)
+
+- Hoeveelheden in de bereiding rekenen mee met het aantal personen ([38c8a44](https://github.com/mrhaver/recepkes/commit/38c8a44aff2b1685951d0c73ab9b4874cece34ab))
+
+[Alle wijzigingen sinds v2026.12.14.2](https://github.com/mrhaver/recepkes/compare/v2026.12.14.2...v2026.12.14.3)
+
 ## v2026.12.14.2 (14-12-2026 10:29)
 
 - Instagram: lukt het inlezen niet, dan zegt Chefke dat het recept in de caption moet staan ([5e39838](https://github.com/mrhaver/recepkes/commit/5e398387708421c160a22f0dbe50415912ad818d))

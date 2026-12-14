@@ -13,7 +13,7 @@ Zeeuws-Vlaams en gewoon Nederlands kunnen ook (Meer → Taal).
 | Onderdeel | Wat het doet |
 |---|---|
 | **Chefke** | Vraag wat je vandaag eet, laat hem iets op de lijst of het weekmenu zetten. Stuur een **foto** of plak een **link** (ook Instagram) en hij maakt er een recept van, met de foto van de site erbij (geen foto? dan zoekt hij er een bij Pexels). Vraag om een **foto** bij je recepten: hij zoekt er 3 bij Pexels en jij kiest. |
-| **Recepten** | Je eigen kookboek: ingrediënten, stappen, foto, labels. Zoeken op naam, label of ingrediënt. Porties omrekenen met + en −. Tijdens het koken blijft je scherm aan. |
+| **Recepten** | Je eigen kookboek: ingrediënten, stappen, foto, labels. Zoeken op naam, label of ingrediënt. Porties omrekenen met + en −; ook hoeveelheden in de bereiding (200 g, 2 el …) rekenen mee. Tijdens het koken blijft je scherm aan. |
 | **Recepten delen** | Deel een recept via een link; de ontvanger kan het lezen zonder account of met één tik bewaren. |
 | **Boodschappenlijst** | Plak een lang lijstje, appje of recept, of maak een foto van een briefje: Chefke zet de boodschappen klaar. Typ je zelf iets, dan koppelt de app het aan je ingrediënten en raadt hij de afdeling; bij een typfout vraagt hij "Bedoel je…?". Een recept of hele week in één tik op de lijst, gesorteerd op afdeling, dubbele ingrediënten samengevoegd, live gedeeld met je huisgenoten. Bovenaan zie je per recept hoeveel er al in het mandje ligt; tik op een recept om alleen die boodschappen te zien. |
 | **Weekmenu** | Recepten per dag inplannen. |
