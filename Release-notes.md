@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.14.13 (14-12-2026 20:25)
+
+- Meer: blok 'In cijfers' weggehaald ([002f3f2](https://github.com/mrhaver/recepkes/commit/002f3f264121884cf09a577487e6263e64dd5075))
+
+[Alle wijzigingen sinds v2026.12.14.12](https://github.com/mrhaver/recepkes/compare/v2026.12.14.12...v2026.12.14.13)
+
 ## v2026.12.14.12 (14-12-2026 18:42)
 
 - Kaarten: code pas groot tonen als je erop tikt ([7489d41](https://github.com/mrhaver/recepkes/commit/7489d412fd3f27962e9111185629748a0b8d17f4))

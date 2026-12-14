@@ -43,8 +43,8 @@ opzeggen doe je onder *Meer → Abonnement* (betalen via Stripe, per maand).
 Nieuw? De eerste keer na het inloggen biedt de app een korte **rondleiding** aan (later opnieuw via *Meer*). Bij het
 aanmaken van een account kies je meteen je **taal**: Brabants, Zeeuws-Vlaams of Nederlands.
 
-**Jullie in cijfers:** onder *Meer* zie je wat jullie de afgelopen 30 dagen deden (boodschappen gekocht, maaltijden
-ingepland, meest gekocht). Wat we daarvoor bijhouden en wat we er later mee willen: [Statistieken: ideeën](Statistieken-ideeen).
+**Statistieken:** Recepkes houdt per huishouden bij wat er gebeurt (boodschappen gekocht, maaltijden ingepland, …).
+Wat we bijhouden en wat we er later mee willen: [Statistieken: ideeën](Statistieken-ideeen).
 
 **Privacy:** om de app te verbeteren houdt Recepkes bij welke pagina's en functies gebruikt worden (zonder de inhoud
 van je recepten of boodschappen). Die gegevens zijn alleen voor de beheerders en worden na een jaar verwijderd.
