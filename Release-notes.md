@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.14.12 (14-12-2026 18:42)
+
+- Kaarten: code pas groot tonen als je erop tikt ([7489d41](https://github.com/mrhaver/recepkes/commit/7489d412fd3f27962e9111185629748a0b8d17f4))
+
+[Alle wijzigingen sinds v2026.12.14.11](https://github.com/mrhaver/recepkes/compare/v2026.12.14.11...v2026.12.14.12)
+
 ## v2026.12.14.11 (14-12-2026 18:18)
 
 - Beheer: compacte huishoudenslijst met aparte detailpagina ([3512ba3](https://github.com/mrhaver/recepkes/commit/3512ba3ec24a4079b5cbf28d299437ecbe320414))
