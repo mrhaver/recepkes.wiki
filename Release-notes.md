@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.14.10 (14-12-2026 18:10)
+
+- Beheer: huishoudens als overzichtelijke kaartjes ([261fae4](https://github.com/mrhaver/recepkes/commit/261fae40e072c609ff1d67ca61c644cd91150e96))
+
+[Alle wijzigingen sinds v2026.12.14.9](https://github.com/mrhaver/recepkes/compare/v2026.12.14.9...v2026.12.14.10)
+
 ## v2026.12.14.9 (14-12-2026 17:18)
 
 - Brabants: oew in plaats van ulder en gullie ([cd7f418](https://github.com/mrhaver/recepkes/commit/cd7f418740c0035bf51e1efc7748e5d40307c19d))
