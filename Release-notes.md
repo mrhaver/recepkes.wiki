@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.14.14 (14-12-2026 21:55)
+
+- Menu: actief tabblad klopt weer na draaien van je telefoon ([329e675](https://github.com/mrhaver/recepkes/commit/329e6750c61bbcbfc5387de4035d8f14ce2f891b))
+
+[Alle wijzigingen sinds v2026.12.14.13](https://github.com/mrhaver/recepkes/compare/v2026.12.14.13...v2026.12.14.14)
+
 ## v2026.12.14.13 (14-12-2026 20:25)
 
 - Meer: blok 'In cijfers' weggehaald ([002f3f2](https://github.com/mrhaver/recepkes/commit/002f3f264121884cf09a577487e6263e64dd5075))
