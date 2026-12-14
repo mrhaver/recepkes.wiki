@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.14.15 (14-12-2026 22:54)
+
+- Afwasser: 20 berichten per dag met Chefke kletsen ([b170b3a](https://github.com/mrhaver/recepkes/commit/b170b3a588a8dc3b2d370a0cf3027eea92b9f1f6))
+
+[Alle wijzigingen sinds v2026.12.14.14](https://github.com/mrhaver/recepkes/compare/v2026.12.14.14...v2026.12.14.15)
+
 ## v2026.12.14.14 (14-12-2026 21:55)
 
 - Menu: actief tabblad klopt weer na draaien van je telefoon ([329e675](https://github.com/mrhaver/recepkes/commit/329e6750c61bbcbfc5387de4035d8f14ce2f891b))
