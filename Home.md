@@ -43,6 +43,9 @@ opzeggen doe je onder *Meer → Abonnement* (betalen via Stripe, per maand).
 Nieuw? De eerste keer na het inloggen biedt de app een korte **rondleiding** aan (later opnieuw via *Meer*). Bij het
 aanmaken van een account kies je meteen je **taal**: Brabants, Zeeuws-Vlaams of Nederlands.
 
+**Privacy:** om de app te verbeteren houdt Recepkes bij welke pagina's en functies gebruikt worden (zonder de inhoud
+van je recepten of boodschappen). Die gegevens zijn alleen voor de beheerders en worden na een jaar verwijderd.
+
 ## Voor ontwikkelaars
 
 Code en technische uitleg staan in de [README](https://github.com/mrhaver/recepkes#readme).
