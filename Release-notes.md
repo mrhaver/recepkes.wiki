@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.14.1 (14-12-2026 10:18)
+
+- Kaarten: code meteen groot op wit scherm, met tip voor de helderheid ([18f9724](https://github.com/mrhaver/recepkes/commit/18f9724ae58b8e83337bf9540f1409aff2a9b984))
+
+[Alle wijzigingen sinds v2026.12.13.12](https://github.com/mrhaver/recepkes/compare/v2026.12.13.12...v2026.12.14.1)
+
 ## v2026.12.13.12 (13-12-2026 23:24)
 
 - Bij de daglimiet stopt het inlezen: geen tekstherkenning meer, zelf invoeren kan wel ([6626c4c](https://github.com/mrhaver/recepkes/commit/6626c4cf0a603b1a2b94381e4da316d71530711e))
