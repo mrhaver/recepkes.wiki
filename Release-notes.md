@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.14.6 (14-12-2026 15:09)
+
+- Weekmenu met ontbijt, lunch, diner en meer; de melding vertelt wat jullie vanavond eten ([d7bf4f5](https://github.com/mrhaver/recepkes/commit/d7bf4f526cc327870c40f4cc92f5ec1f2566894d))
+
+[Alle wijzigingen sinds v2026.12.14.5](https://github.com/mrhaver/recepkes/compare/v2026.12.14.5...v2026.12.14.6)
+
 ## v2026.12.14.5 (14-12-2026 13:02)
 
 - Recepten beoordelen met een cijfer, en Jullie in cijfers onder Meer ([c66ab8e](https://github.com/mrhaver/recepkes/commit/c66ab8ed8b9549703a27673c92b1a601ae84df2d))
