@@ -31,7 +31,7 @@ Zeeuws-Vlaams en gewoon Nederlands kunnen ook (Meer → Taal).
 | | Prijs | Recepten | Recepten inlezen door Chefke (foto of link) | Chefke | Boodschappen uit tekst/foto | Meldingen | Kaarten | Koppelingen (Siri) |
 |---|---|---|---|---|---|---|---|---|
 | **Afwasser** | Gratis | tot 10 | 1 per dag | 20 berichten per dag | 1 per dag | – | – | – |
-| **Hulpkok** | €1,50 per maand | tot 100 | 3 per dag | 25 berichten per dag | 20 per dag | ✓ | tot 10 | ✓ |
+| **Hulpkok** | €1,50 per maand | tot 100 | 3 per dag | 50 berichten per dag | 20 per dag | ✓ | tot 10 | ✓ |
 | **Chef-kok** | €3 per maand | onbeperkt | 10 per dag | onbeperkt | onbeperkt | ✓ | onbeperkt | ✓ |
 
 **30% van elk abonnement gaat naar de Voedselbank en Stichting Armoedefonds.**

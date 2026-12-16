@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.16.1 (16-12-2026 15:09)
+
+- Beheer: 'laatst actief' klopt weer; Hulpkok 50 berichten per dag met Chefke ([4dccf39](https://github.com/mrhaver/recepkes/commit/4dccf398fae222f5ab8488cbe5f9f723f679a39e))
+
+[Alle wijzigingen sinds v2026.12.14.16](https://github.com/mrhaver/recepkes/compare/v2026.12.14.16...v2026.12.16.1)
+
 ## v2026.12.14.16 (14-12-2026 22:57)
 
 - Brabants: 'Hedde gij een idee' bij Chefke ([1b84b09](https://github.com/mrhaver/recepkes/commit/1b84b09130b6478bbb1be4171f4ab404af1be992))
