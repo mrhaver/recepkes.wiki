@@ -52,4 +52,5 @@ van je recepten of boodschappen). Die gegevens zijn alleen voor de beheerders en
 ## Voor ontwikkelaars
 
 Code en technische uitleg staan in de [README](https://github.com/mrhaver/recepkes#readme).
+Een nieuw project op dezelfde manier opzetten? Zie [Standaard projectopzet](Standaard-opzet).
 Elke uitrol naar productie krijgt een tag (`vJJJJ.MM.DD.N`) en een regel in de [Release notes](Release-notes).

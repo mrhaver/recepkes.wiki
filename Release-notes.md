@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.16.2 (16-12-2026 20:02)
+
+- Wiki: standaard projectopzet voor nieuwe apps ([0cc9136](https://github.com/mrhaver/recepkes/commit/0cc9136ef230197126803003df8a8fb3f39034fb))
+
+[Alle wijzigingen sinds v2026.12.16.1](https://github.com/mrhaver/recepkes/compare/v2026.12.16.1...v2026.12.16.2)
+
 ## v2026.12.16.1 (16-12-2026 15:09)
 
 - Beheer: 'laatst actief' klopt weer; Hulpkok 50 berichten per dag met Chefke ([4dccf39](https://github.com/mrhaver/recepkes/commit/4dccf398fae222f5ab8488cbe5f9f723f679a39e))
