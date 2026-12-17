@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.17.2 (17-12-2026 19:25)
+
+- Recept: bronlink naar Instagram opent het bericht zelf ([cf086cf](https://github.com/mrhaver/recepkes/commit/cf086cf9ba71f3355b0eb28651898684219749cd))
+
+[Alle wijzigingen sinds v2026.12.17.1](https://github.com/mrhaver/recepkes/compare/v2026.12.17.1...v2026.12.17.2)
+
 ## v2026.12.17.1 (17-12-2026 18:45)
 
 - Recept: bron als klikbare link, foto en lange tekst passen altijd op het scherm ([8938160](https://github.com/mrhaver/recepkes/commit/8938160672d6bcbe3a0f588811a9e11076a2a32a))
