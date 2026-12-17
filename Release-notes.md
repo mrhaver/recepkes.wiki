@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.17.1 (17-12-2026 18:45)
+
+- Recept: bron als klikbare link, foto en lange tekst passen altijd op het scherm ([8938160](https://github.com/mrhaver/recepkes/commit/8938160672d6bcbe3a0f588811a9e11076a2a32a))
+
+[Alle wijzigingen sinds v2026.12.16.2](https://github.com/mrhaver/recepkes/compare/v2026.12.16.2...v2026.12.17.1)
+
 ## v2026.12.16.2 (16-12-2026 20:02)
 
 - Wiki: standaard projectopzet voor nieuwe apps ([0cc9136](https://github.com/mrhaver/recepkes/commit/0cc9136ef230197126803003df8a8fb3f39034fb))
