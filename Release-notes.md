@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.19.1 (19-12-2026 19:03)
+
+- Recept bewerken: groter veld voor de omschrijving ([8df828a](https://github.com/mrhaver/recepkes/commit/8df828acf03e8daf24d7b5c752576e4c82ddf1f0))
+
+[Alle wijzigingen sinds v2026.12.17.2](https://github.com/mrhaver/recepkes/compare/v2026.12.17.2...v2026.12.19.1)
+
 ## v2026.12.17.2 (17-12-2026 19:25)
 
 - Recept: bronlink naar Instagram opent het bericht zelf ([cf086cf](https://github.com/mrhaver/recepkes/commit/cf086cf9ba71f3355b0eb28651898684219749cd))
