@@ -46,6 +46,9 @@ aanmaken van een account kies je meteen je **taal**: Brabants, Zeeuws-Vlaams of 
 **Statistieken:** Recepkes houdt per huishouden bij wat er gebeurt (boodschappen gekocht, maaltijden ingepland, …).
 Wat we bijhouden en wat we er later mee willen: [Statistieken: ideeën](Statistieken-ideeen).
 
+**Feestthema's:** rond feestdagen (o.a. Carnaval, Pasen, Koningsdag, Sinterklaas en Kerst) krijgt de app vanzelf andere
+kleuren en een rustige versiering.
+
 **Privacy:** om de app te verbeteren houdt Recepkes bij welke pagina's en functies gebruikt worden (zonder de inhoud
 van je recepten of boodschappen). Die gegevens zijn alleen voor de beheerders en worden na een jaar verwijderd.
 

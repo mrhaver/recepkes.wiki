@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.22.2 (22-12-2026 14:21)
+
+- Feestthema's: Carnaval, Koningsdag, Sinterklaas en nog veel meer, vanzelf op datum ([2d526b3](https://github.com/mrhaver/recepkes/commit/2d526b38c34b99979e16a4c9815c646fcac1fba7))
+
+[Alle wijzigingen sinds v2026.12.22.1](https://github.com/mrhaver/recepkes/compare/v2026.12.22.1...v2026.12.22.2)
+
 ## v2026.12.22.1 (22-12-2026 09:46)
 
 - Feestthema's: Kerst tot en met 5 januari, Pasen staat klaar ([9057c29](https://github.com/mrhaver/recepkes/commit/9057c29579602088952b403ca193d00375426e4a))
