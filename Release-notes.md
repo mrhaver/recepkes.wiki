@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.22.1 (22-12-2026 09:46)
+
+- Feestthema's: Kerst tot en met 5 januari, Pasen staat klaar ([9057c29](https://github.com/mrhaver/recepkes/commit/9057c29579602088952b403ca193d00375426e4a))
+
+[Alle wijzigingen sinds v2026.12.19.1](https://github.com/mrhaver/recepkes/compare/v2026.12.19.1...v2026.12.22.1)
+
 ## v2026.12.19.1 (19-12-2026 19:03)
 
 - Recept bewerken: groter veld voor de omschrijving ([8df828a](https://github.com/mrhaver/recepkes/commit/8df828acf03e8daf24d7b5c752576e4c82ddf1f0))
