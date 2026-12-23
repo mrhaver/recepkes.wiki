@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.23.3 (23-12-2026 19:52)
+
+- Kerst: de slee komt steeds op een andere hoogte en van links of rechts ([af03787](https://github.com/mrhaver/recepkes/commit/af03787a38d92ca403b2e7113c9171af6822c6dd))
+
+[Alle wijzigingen sinds v2026.12.23.2](https://github.com/mrhaver/recepkes/compare/v2026.12.23.2...v2026.12.23.3)
+
 ## v2026.12.23.2 (23-12-2026 19:47)
 
 - Kerst: af en toe vliegt de kerstman met zijn rendieren voorbij ([b0bdf70](https://github.com/mrhaver/recepkes/commit/b0bdf705af2830f45f7d5a5ae338d18200ad6ca4))
