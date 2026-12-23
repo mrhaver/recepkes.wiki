@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.23.4 (23-12-2026 19:57)
+
+- Kerst: slee vliegt schuin achter de kaartjes, mutsje goed bij Chefke ([5fef762](https://github.com/mrhaver/recepkes/commit/5fef7627278a393f6e468c10969b360e623c2519))
+
+[Alle wijzigingen sinds v2026.12.23.3](https://github.com/mrhaver/recepkes/compare/v2026.12.23.3...v2026.12.23.4)
+
 ## v2026.12.23.3 (23-12-2026 19:52)
 
 - Kerst: de slee komt steeds op een andere hoogte en van links of rechts ([af03787](https://github.com/mrhaver/recepkes/commit/af03787a38d92ca403b2e7113c9171af6822c6dd))
