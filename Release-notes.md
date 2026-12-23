@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.23.2 (23-12-2026 19:47)
+
+- Kerst: af en toe vliegt de kerstman met zijn rendieren voorbij ([b0bdf70](https://github.com/mrhaver/recepkes/commit/b0bdf705af2830f45f7d5a5ae338d18200ad6ca4))
+
+[Alle wijzigingen sinds v2026.12.23.1](https://github.com/mrhaver/recepkes/compare/v2026.12.23.1...v2026.12.23.2)
+
 ## v2026.12.23.1 (23-12-2026 19:42)
 
 - Kerst: een mutsje op de laatste letter van de titels ([98b8f27](https://github.com/mrhaver/recepkes/commit/98b8f27e169a240da72b9e07912b63c4b5aabe67))
