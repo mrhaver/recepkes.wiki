@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.23.5 (23-12-2026 20:04)
+
+- Kerst: de slee slingert door het scherm en komt ongeveer elke minuut ([304cf6e](https://github.com/mrhaver/recepkes/commit/304cf6eb4097bd376c3d52655735afec78483dbc))
+
+[Alle wijzigingen sinds v2026.12.23.4](https://github.com/mrhaver/recepkes/compare/v2026.12.23.4...v2026.12.23.5)
+
 ## v2026.12.23.4 (23-12-2026 19:57)
 
 - Kerst: slee vliegt schuin achter de kaartjes, mutsje goed bij Chefke ([5fef762](https://github.com/mrhaver/recepkes/commit/5fef7627278a393f6e468c10969b360e623c2519))
