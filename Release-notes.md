@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.23.1 (23-12-2026 19:42)
+
+- Kerst: een mutsje op de laatste letter van de titels ([98b8f27](https://github.com/mrhaver/recepkes/commit/98b8f27e169a240da72b9e07912b63c4b5aabe67))
+
+[Alle wijzigingen sinds v2026.12.22.2](https://github.com/mrhaver/recepkes/compare/v2026.12.22.2...v2026.12.23.1)
+
 ## v2026.12.22.2 (22-12-2026 14:21)
 
 - Feestthema's: Carnaval, Koningsdag, Sinterklaas en nog veel meer, vanzelf op datum ([2d526b3](https://github.com/mrhaver/recepkes/commit/2d526b38c34b99979e16a4c9815c646fcac1fba7))
