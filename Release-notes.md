@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.24.1 (24-12-2026 18:18)
+
+- Chefke: Enter geeft een nieuwe regel, versturen met de knop ([b9f23bc](https://github.com/mrhaver/recepkes/commit/b9f23bcb771aaa6ea5d2cda11f4ef80d6c627abc))
+
+[Alle wijzigingen sinds v2026.12.23.5](https://github.com/mrhaver/recepkes/compare/v2026.12.23.5...v2026.12.24.1)
+
 ## v2026.12.23.5 (23-12-2026 20:04)
 
 - Kerst: de slee slingert door het scherm en komt ongeveer elke minuut ([304cf6e](https://github.com/mrhaver/recepkes/commit/304cf6eb4097bd376c3d52655735afec78483dbc))
