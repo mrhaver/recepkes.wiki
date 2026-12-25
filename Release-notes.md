@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.25.1 (25-12-2026 21:53)
+
+- Chefke: gekopieerde link uitlezen met één tik, en voortgang zien bij het inlezen ([c5f7e2d](https://github.com/mrhaver/recepkes/commit/c5f7e2d5d2b52aa6269b8fffe8b95785d3d1857b))
+
+[Alle wijzigingen sinds v2026.12.24.1](https://github.com/mrhaver/recepkes/compare/v2026.12.24.1...v2026.12.25.1)
+
 ## v2026.12.24.1 (24-12-2026 18:18)
 
 - Chefke: Enter geeft een nieuwe regel, versturen met de knop ([b9f23bc](https://github.com/mrhaver/recepkes/commit/b9f23bcb771aaa6ea5d2cda11f4ef80d6c627abc))
