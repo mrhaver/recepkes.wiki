@@ -46,6 +46,9 @@ aanmaken van een account kies je meteen je **taal**: Brabants, Zeeuws-Vlaams of 
 **Statistieken:** Recepkes houdt per huishouden bij wat er gebeurt (boodschappen gekocht, maaltijden ingepland, …).
 Wat we bijhouden en wat we er later mee willen: [Statistieken: ideeën](Statistieken-ideeen).
 
+**Wat kan ik maken?** Typ tegen Chefke wat je in huis hebt, of stuur een foto van je lijstje, koelkast of voorraadkast.
+Hij toont welke van je eigen recepten (bijna) kunnen en zet wat mist op de boodschappenlijst.
+
 **Feestthema's:** rond feestdagen (o.a. Carnaval, Pasen, Koningsdag, Sinterklaas en Kerst) krijgt de app vanzelf andere
 kleuren en een rustige versiering.
 

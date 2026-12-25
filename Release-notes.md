@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.25.2 (25-12-2026 21:58)
+
+- Chefke: wat kan ik maken met wat ik in huis heb, via tekst of foto ([73f7f7a](https://github.com/mrhaver/recepkes/commit/73f7f7a97c7161071a31ba7733a3cbad16452718))
+
+[Alle wijzigingen sinds v2026.12.25.1](https://github.com/mrhaver/recepkes/compare/v2026.12.25.1...v2026.12.25.2)
+
 ## v2026.12.25.1 (25-12-2026 21:53)
 
 - Chefke: gekopieerde link uitlezen met één tik, en voortgang zien bij het inlezen ([c5f7e2d](https://github.com/mrhaver/recepkes/commit/c5f7e2d5d2b52aa6269b8fffe8b95785d3d1857b))
