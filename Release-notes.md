@@ -2,6 +2,12 @@
 
 Elke uitrol naar productie (https://app.recepkes.nl), nieuwste bovenaan.
 
+## v2026.12.26.1 (26-12-2026 12:36)
+
+- Boodschappen typen: hoeveelheid wordt ook herkend als die achteraan staat of voluit is ([e0715a8](https://github.com/mrhaver/recepkes/commit/e0715a8ffa788173aea29e7122df8f9161af4e01))
+
+[Alle wijzigingen sinds v2026.12.25.2](https://github.com/mrhaver/recepkes/compare/v2026.12.25.2...v2026.12.26.1)
+
 ## v2026.12.25.2 (25-12-2026 21:58)
 
 - Chefke: wat kan ik maken met wat ik in huis heb, via tekst of foto ([73f7f7a](https://github.com/mrhaver/recepkes/commit/73f7f7a97c7161071a31ba7733a3cbad16452718))
